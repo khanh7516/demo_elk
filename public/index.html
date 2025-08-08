@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Koogle Search!</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      margin-bottom: 250px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+    }
+
+    .logo {
+      font-size: 100px;
+      font-weight: bold;
+      color: #4285f4;
+      margin-bottom: 10px;
+    }
+
+    .logo span:nth-child(2) { color: #ea4335; }
+    .logo span:nth-child(3) { color: #fbbc05; }
+    .logo span:nth-child(4) { color: #34a853; }
+    .logo span:nth-child(5) { color: #fbbc05; }
+    .logo span:nth-child(6) { color: #ea4335; }
+
+    .search-box {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      color: #888;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px 10px 10px 52px;
+      font-size: 18px;
+      border: 1px solid #dfe1e5;
+      border-radius: 24px;
+      outline: none;
+      box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+      transition: all 0.2s ease-in-out;
+    }
+
+    input[type="text"]:focus {
+      border-color: #4285f4;
+    }
+
+    .autocomplete-list {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: white;
+      border-top: none;
+      border-radius: 0 0 24px 24px;
+      max-height: 250px;
+      overflow-y: auto;
+      z-index: 10;
+    }
+
+    .autocomplete-item {
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+
+    .autocomplete-item:hover {
+      background-color: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <span>K</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+    </div>
+
+    <div class="search-box">
+      <i class="fas fa-search search-icon"></i>
+      <input id="search-input" type="text" placeholder="Tìm kiếm trên Koogle..." autocomplete="off" />
+      <div id="autocomplete-list" class="autocomplete-list"></div>
+    </div>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('search-input');
+    const autocompleteList = document.getElementById('autocomplete-list');
+
+    let debounceTimeout;
+    searchInput.addEventListener('input', function () {
+      const value = this.value.trim();
+      clearTimeout(debounceTimeout);
+
+      if (!value) {
+        autocompleteList.innerHTML = '';
+        return;
+      }
+
+      debounceTimeout = setTimeout(async () => {
+        try {
+          const res = await fetch(`/champion/autocomplete?q=${encodeURIComponent(value)}`);
+          const suggestions = await res.json();
+
+          autocompleteList.innerHTML = '';
+          suggestions.forEach(suggestion => {
+            const item = document.createElement('div');
+            item.className = 'autocomplete-item';
+            item.textContent = suggestion;
+            item.addEventListener('click', () => {
+              searchInput.value = suggestion;
+              autocompleteList.innerHTML = '';
+              // TODO: Optionally auto-trigger search here
+            });
+            autocompleteList.appendChild(item);
+          });
+        } catch (err) {
+          console.error('Error fetching autocomplete suggestions:', err);
+        }
+      }, 300);
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.search-box')) {
+        autocompleteList.innerHTML = '';
+      }
+    });
+
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        const keyword = this.value.trim();
+        window.location.href = `/champion/es?name=${encodeURIComponent(keyword)}`;
+      }
+    });
+  </script>
+</body>
+</html>

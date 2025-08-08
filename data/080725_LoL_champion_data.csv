@@ -1,0 +1,174 @@
+name,id_champion,apiname,nickname,difficulty,herotype,alttype,resource,rangetype,date,patch,changes,role,client_positions,external_positions,damage,toughness,control,mobility,utility,style,adaptivetype
+Aatrox,266,Aatrox,the Darkin Blade,2,Fighter,Tank,Blood Well,Melee,6/13/2013,V3.8,V25.12,{'Juggernaut'},{'Top'},{'Top'},3,3,2,2,2,20,Physical
+Ahri,103,Ahri,the Nine-Tailed Fox,2,Mage,Assassin,Mana,Ranged,12/14/2011,V1.0.0.131,V25.13,{'Burst'},{'Middle'},{'Middle'},3,1,2,3,1,100,Magic
+Akali,84,Akali,the Rogue Assassin,3,Assassin,,Energy,Melee,5/11/2010,V1.0.0.85,V25.12,{'Assassin'},"{'Middle', 'Top'}","{'Middle', 'Top'}",3,1,1,3,1,65,Physical
+Akshan,166,Akshan,the Rogue Sentinel,3,Marksman,Assassin,Mana,Ranged,7/22/2021,V11.15,V14.22,"{'Assassin', 'Marksman'}",{'Middle'},{'Middle'},3,1,1,3,2,1,Physical
+Alistar,12,Alistar,the Minotaur,1,Tank,Support,Mana,Melee,2/21/2009,Alpha Week 2,V14.16,{'Vanguard'},{'Support'},{'Support'},1,3,3,1,2,65,Magic
+Ambessa,799,Ambessa,Matriarch of War,3,Fighter,Assassin,Energy,Melee,11/6/2024,V14.22,V25.11,"{'Diver', 'Skirmisher'}",{'Top'},{'Top'},3,2,1,3,1,55,Physical
+Amumu,32,Amumu,the Sad Mummy,1,Tank,Support,Mana,Melee,6/26/2009,"June 26, 2009 Patch",V14.9,{'Vanguard'},{'Jungle'},"{'Jungle', 'Support'}",2,3,3,1,1,90,Magic
+Anivia,34,Anivia,the Cryophoenix,2,Mage,Support,Mana,Ranged,7/10/2009,"July 10, 2009 Patch",V25.13,{'Battlemage'},{'Middle'},{'Middle'},3,1,3,1,2,100,Magic
+Annie,1,Annie,the Dark Child,1,Mage,Support,Mana,Ranged,2/21/2009,Alpha Week 2,V25.11,{'Burst'},{'Middle'},{'Middle'},3,1,3,1,2,100,Magic
+Aphelios,523,Aphelios,the Weapon of the Faithful,3,Marksman,,Mana,Ranged,12/11/2019,V9.24,V25.12,{'Marksman'},{'Bottom'},{'Bottom'},3,1,2,1,1,20,Physical
+Ashe,22,Ashe,the Frost Archer,1,Marksman,Support,Mana,Ranged,2/21/2009,Alpha Week 2,V25.11,{'Marksman'},"{'Support', 'Bottom'}","{'Support', 'Bottom'}",2,1,3,1,2,20,Physical
+Aurelion Sol,136,AurelionSol,The Star Forger,2,Mage,,Mana,Ranged,3/24/2016,V6.6,V25.12,{'Battlemage'},{'Middle'},{'Middle'},3,1,2,2,1,100,Magic
+Aurora,893,Aurora,the Witch Between Worlds,2,Mage,Assassin,Mana,Ranged,7/17/2024,V14.14,V25.12,"{'Burst', 'Assassin'}","{'Middle', 'Top'}","{'Middle', 'Top'}",3,1,2,3,1,100,Magic
+Azir,268,Azir,the Emperor of the Sands,3,Mage,Marksman,Mana,Ranged,9/16/2014,V4.16,V25.13,{'Specialist'},{'Middle'},{'Middle'},3,1,2,2,1,45,Magic
+Bard,432,Bard,the Wandering Caretaker,2,Support,Mage,Mana,Ranged,3/12/2015,V5.5,V25.12,{'Catcher'},{'Support'},{'Support'},1,1,3,2,3,65,Magic
+Bel'Veth,200,Belveth,the Empress of the Void,2,Fighter,,None,Melee,6/9/2022,V12.11,V25.12,{'Skirmisher'},{'Jungle'},{'Jungle'},3,1,2,3,1,0,Physical
+Blitzcrank,53,Blitzcrank,the Great Steam Golem,1,Tank,Support,Mana,Melee,9/2/2009,V0.9.22.16,V25.08,{'Catcher'},{'Support'},{'Support'},1,2,3,1,1,90,Physical
+Brand,63,Brand,the Burning Vengeance,2,Mage,Support,Mana,Ranged,4/12/2011,V1.0.0.115,V25.12,{'Burst'},"{'Jungle', 'Support'}","{'Jungle', 'Support', 'Middle'}",3,1,2,1,1,100,Magic
+Braum,201,Braum,the Heart of the Freljord,2,Tank,Support,Mana,Melee,5/12/2014,V4.7,V14.20,{'Warden'},{'Support'},{'Support'},1,2,3,1,2,90,Magic
+Briar,233,Briar,the Restrained Hunger,2,Fighter,Assassin,Frenzy,Melee,9/14/2023,V13.18,V25.13,{'Diver'},{'Jungle'},{'Jungle'},2,2,3,3,1,10,Physical
+Caitlyn,51,Caitlyn,the Sheriff of Piltover,1,Marksman,,Mana,Ranged,1/4/2011,V1.0.0.108,V25.06,{'Marksman'},{'Bottom'},{'Bottom'},3,1,2,2,1,10,Physical
+Camille,164,Camille,the Steel Shadow,2,Fighter,Assassin,Mana,Melee,12/7/2016,V6.24,V14.21,{'Diver'},{'Top'},"{'Support', 'Top'}",3,2,2,3,1,40,Physical
+Cassiopeia,69,Cassiopeia,the Serpent's Embrace,3,Mage,,Mana,Ranged,12/14/2010,V1.0.0.107,V25.03,{'Battlemage'},{'Middle'},{'Middle'},3,1,3,1,1,100,Magic
+Cho'Gath,31,Chogath,the Terror of the Void,1,Tank,Mage,Mana,Melee,6/26/2009,"June 26, 2009 Patch",V25.11,{'Specialist'},{'Top'},{'Top'},2,3,2,1,1,65,Magic
+Corki,42,Corki,the Daring Bombardier,2,Marksman,Mage,Mana,Ranged,9/19/2009,V0.9.25.21,V25.06,{'Marksman'},{'Middle'},{'Middle'},3,1,1,2,1,45,Physical
+Darius,122,Darius,the Hand of Noxus,2,Fighter,Tank,Mana,Melee,5/23/2012,V1.0.0.140,V25.12,{'Juggernaut'},{'Top'},{'Top'},3,2,2,1,1,55,Physical
+Diana,131,Diana,Scorn of the Moon,1,Fighter,Assassin,Mana,Melee,8/7/2012,V1.0.0.144,V25.11,"{'Diver', 'Assassin'}","{'Jungle', 'Middle'}","{'Jungle', 'Middle'}",3,2,2,2,1,65,Magic
+Dr. Mundo,36,DrMundo,the Madman of Zaun,1,Tank,Fighter,Health,Melee,9/2/2009,V0.9.22.16,V25.05,{'Juggernaut'},{'Top'},{'Top'},2,3,1,1,1,55,Physical
+Draven,119,Draven,the Glorious Executioner,3,Marksman,,Mana,Ranged,6/6/2012,V1.0.0.140b,V25.06,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,2,1,10,Physical
+Ekko,245,Ekko,the Boy Who Shattered Time,2,Assassin,Mage,Mana,Melee,5/29/2015,V5.10,V25.04,{'Assassin'},"{'Jungle', 'Middle'}","{'Jungle', 'Middle'}",3,2,2,3,1,75,Magic
+Elise,60,Elise,the Spider Queen,2,Assassin,Mage,Mana,Ranged,10/26/2012,V1.0.0.150,V25.12,{'Diver'},{'Jungle'},{'Jungle'},2,2,2,2,1,65,Magic
+Evelynn,28,Evelynn,Agony's Embrace,2,Assassin,Mage,Mana,Melee,5/1/2009,"May 1, 2009 Patch",V25.03,{'Assassin'},{'Jungle'},{'Jungle'},2,2,1,2,2,75,Magic
+Ezreal,81,Ezreal,the Prodigal Explorer,2,Marksman,Mage,Mana,Ranged,3/16/2010,V1.0.0.79,V25.06,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,3,1,45,Physical
+Fiddlesticks,9,Fiddlesticks,the Ancient Fear,2,Mage,Support,Mana,Ranged,2/21/2009,Alpha Week 2,V25.13,{'Specialist'},{'Jungle'},{'Jungle'},3,1,3,1,1,100,Magic
+Fiora,114,Fiora,the Grand Duelist,2,Fighter,Assassin,Mana,Melee,2/29/2012,V1.0.0.135,V25.06,{'Skirmisher'},{'Top'},{'Top'},3,2,2,2,2,20,Physical
+Fizz,105,Fizz,the Tidal Trickster,2,Assassin,Fighter,Mana,Melee,11/15/2011,V1.0.0.129,V14.22,{'Assassin'},{'Middle'},{'Middle'},3,1,2,3,1,90,Magic
+Galio,3,Galio,the Colossus,2,Tank,Mage,Mana,Melee,8/10/2010,V1.0.0.98,V25.03,{'Warden'},{'Middle'},"{'Support', 'Middle'}",2,3,3,2,1,100,Magic
+Gangplank,41,Gangplank,the Saltwater Scourge,3,Fighter,,Mana,Melee,8/19/2009,V0.9.22.15,V25.13,{'Specialist'},{'Top'},{'Top'},3,1,1,1,2,75,Physical
+Garen,86,Garen,The Might of Demacia,1,Fighter,Tank,None,Melee,4/27/2010,V1.0.0.83,V25.12,{'Juggernaut'},{'Top'},{'Top'},2,3,1,1,1,75,Physical
+Gnar,150,Gnar,the Missing Link,3,Fighter,Tank,Rage,Ranged,8/14/2014,V4.18,V14.18,{'Specialist'},{'Top'},{'Top'},2,1,1,2,1,45,Physical
+Mega Gnar,150.2,GnarBig,the Missing Link,2,Fighter,Tank,Rage,Melee,8/14/2014,V4.14,V14.9,{'Vanguard'},{'Top'},{'Top'},2,3,2,1,1,65,Physical
+Gragas,79,Gragas,the Rabble Rouser,2,Fighter,Mage,Mana,Melee,2/2/2010,V1.0.0.72,V25.09,{'Vanguard'},{'Jungle'},"{'Jungle', 'Middle', 'Top'}",2,3,3,2,1,90,Magic
+Graves,104,Graves,the Outlaw,2,Marksman,,Mana,Ranged,10/19/2011,V1.0.0.127,V14.24,{'Specialist'},{'Jungle'},{'Jungle'},3,2,1,2,2,20,Physical
+Gwen,887,Gwen,The Hallowed Seamstress,2,Fighter,Assassin,Mana,Melee,4/15/2021,V11.8,V25.12,{'Skirmisher'},{'Top'},"{'Jungle', 'Top'}",3,2,1,3,1,50,Magic
+Hecarim,120,Hecarim,the Shadow of War,2,Fighter,Tank,Mana,Melee,4/18/2012,V1.0.0.138,V14.24,{'Diver'},{'Jungle'},{'Jungle'},2,2,2,2,1,65,Physical
+Heimerdinger,74,Heimerdinger,the Revered Inventor,2,Mage,Support,Mana,Ranged,10/10/2009,V0.9.25.34,V25.03,{'Specialist'},{'Support'},"{'Support', 'Middle', 'Top'}",3,1,2,1,2,100,Magic
+Hwei,910,Hwei,the Visionary,3,Mage,Support,Mana,Ranged,12/5/2023,V13.24,V25.13,{'Artillery'},"{'Support', 'Middle'}","{'Support', 'Middle'}",3,1,3,1,2,90,Magic
+Illaoi,420,Illaoi,the Kraken Priestess,2,Fighter,Tank,Mana,Melee,11/24/2015,V5.23,V25.09,{'Juggernaut'},{'Top'},{'Top'},3,2,1,1,1,65,Physical
+Irelia,39,Irelia,the Blade Dancer,2,Fighter,Assassin,Mana,Melee,11/16/2010,V1.0.0.105,V25.13,{'Diver'},"{'Middle', 'Top'}","{'Middle', 'Top'}",2,2,2,3,2,30,Physical
+Ivern,427,Ivern,the Green Father,2,Support,Mage,Mana,Ranged,10/5/2016,V6.20,V25.12,{'Catcher'},{'Jungle'},{'Jungle'},1,1,3,2,3,10,Magic
+Janna,40,Janna,the Storm's Fury,1,Support,Mage,Mana,Ranged,9/2/2009,V0.9.22.16,V14.20,{'Enchanter'},{'Support'},{'Support'},1,1,3,1,3,100,Magic
+Jarvan IV,59,JarvanIV,the Exemplar of Demacia,1,Fighter,Tank,Mana,Melee,3/1/2011,V1.0.0.112,V25.06,{'Diver'},{'Jungle'},{'Jungle'},2,2,2,2,2,55,Physical
+Jax,24,Jax,Grandmaster at Arms,1,Fighter,Assassin,Mana,Melee,2/21/2009,Alpha Week 2,V25.12,{'Skirmisher'},"{'Jungle', 'Top'}","{'Jungle', 'Top'}",3,2,2,2,1,10,Physical
+Jayce,126,Jayce,the Defender of Tomorrow,3,Marksman,Fighter,Mana,Melee,7/7/2012,V1.0.0.142,V25.04,{'Artillery'},{'Top'},"{'Middle', 'Top'}",3,1,1,2,2,45,Physical
+Jhin,202,Jhin,the Virtuoso,2,Marksman,Mage,Mana,Ranged,2/1/2016,V6.2,V25.06,"{'Catcher', 'Marksman'}",{'Bottom'},{'Bottom'},3,1,2,1,1,20,Physical
+Jinx,222,Jinx,the Loose Cannon,2,Marksman,,Mana,Ranged,10/10/2013,V3.12,V25.06,{'Marksman'},{'Bottom'},{'Bottom'},3,1,2,1,1,10,Physical
+K'Sante,897,KSante,the Pride of Nazumah,3,Tank,Fighter,Mana,Melee,11/2/2022,V12.21,V25.11,"{'Warden', 'Skirmisher'}",{'Top'},{'Top'},2,3,3,2,2,30,Physical
+Kai'Sa,145,Kaisa,Daughter of the Void,3,Marksman,Mage,Mana,Ranged,3/7/2018,V8.5,V25.06,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,3,1,10,Magic
+Kalista,429,Kalista,the Spear of Vengeance,3,Marksman,,Mana,Ranged,11/20/2014,V4.20,V25.12,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,3,2,10,Physical
+Karma,43,Karma,the Enlightened One,1,Mage,Support,Mana,Ranged,2/1/2011,V1.0.0.110,V25.13,"{'Burst', 'Enchanter'}","{'Support', 'Middle'}","{'Support', 'Middle', 'Top'}",2,1,2,1,2,100,Magic
+Karthus,30,Karthus,the Deathsinger,2,Mage,,Mana,Ranged,6/12/2009,"June 12, 2009 Patch",V14.24,{'Battlemage'},{'Jungle'},{'Jungle'},3,1,1,1,2,100,Magic
+Kassadin,38,Kassadin,the Void Walker,2,Assassin,Mage,Mana,Melee,8/7/2009,V0.9.22.7,V25.11,{'Assassin'},{'Middle'},{'Middle'},3,2,1,3,1,90,Magic
+Katarina,55,Katarina,the Sinister Blade,2,Assassin,Mage,None,Melee,9/19/2009,V0.9.25.21,V25.13,{'Assassin'},{'Middle'},{'Middle'},3,1,1,3,1,100,Magic
+Kayle,10,Kayle,the Righteous,2,Mage,Marksman,Mana,Melee,2/21/2009,Alpha Week 2,V14.22,{'Specialist'},{'Top'},{'Top'},3,1,1,1,3,20,Physical
+Kayn,141,Kayn,the Shadow Reaper,3,Fighter,Assassin,Mana,Melee,7/12/2017,V7.14,V25.10,{'Skirmisher'},{'Jungle'},{'Jungle'},3,1,1,3,1,0,Physical
+Kennen,85,Kennen,the Heart of the Tempest,2,Mage,Marksman,Energy,Ranged,4/8/2010,V1.0.0.82,V14.13,{'Specialist'},{'Top'},{'Top'},3,1,3,1,1,65,Magic
+Kha'Zix,121,Khazix,the Voidreaver,2,Assassin,,Mana,Melee,9/27/2012,V1.0.0.148,V25.06,{'Assassin'},{'Jungle'},{'Jungle'},3,1,1,2,1,55,Physical
+Kindred,203,Kindred,The Eternal Hunters,3,Marksman,,Mana,Ranged,10/14/2015,V5.20,V25.13,{'Marksman'},{'Jungle'},{'Jungle'},3,1,2,3,2,20,Physical
+Kled,240,Kled,the Cantankerous Cavalier,3,Fighter,Tank,Courage,Melee,8/10/2016,V6.16,V25.11,{'Skirmisher'},{'Top'},{'Top'},3,2,1,2,1,30,Physical
+Kled & Skaarl,240.1,Kled,the Cantankerous Cavalier,3,Fighter,Tank,Courage,Melee,8/10/2016,V6.16,V12.10,{'Skirmisher'},{'Top'},{'Top'},3,2,1,3,1,30,Physical
+Kog'Maw,96,KogMaw,the Mouth of the Abyss,2,Marksman,Mage,Mana,Ranged,6/24/2010,V1.0.0.94,V25.04,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,1,1,10,Physical
+LeBlanc,7,Leblanc,the Deceiver,2,Assassin,Mage,Mana,Ranged,11/2/2010,V1.0.0.104,V25.12,{'Burst'},{'Middle'},{'Middle'},3,1,2,3,1,100,Magic
+Lee Sin,64,LeeSin,the Blind Monk,2,Fighter,Assassin,Energy,Melee,4/1/2011,V1.0.0.114,V25.12,{'Diver'},{'Jungle'},{'Jungle'},3,2,2,3,1,55,Physical
+Leona,89,Leona,the Radiant Dawn,1,Tank,Support,Mana,Melee,7/13/2011,V1.0.0.121,V25.09,{'Vanguard'},{'Support'},{'Support'},1,3,3,1,1,90,Physical
+Lillia,876,Lillia,the Bashful Bloom,3,Fighter,Mage,Mana,Melee,7/22/2020,V10.15,V25.07,{'Skirmisher'},{'Jungle'},{'Jungle'},3,1,2,2,2,80,Magic
+Lissandra,127,Lissandra,the Ice Witch,2,Mage,,Mana,Ranged,4/30/2013,V3.6,V25.06,{'Burst'},{'Middle'},{'Middle'},3,1,3,2,1,100,Magic
+Lucian,236,Lucian,the Purifier,2,Marksman,Assassin,Mana,Ranged,8/22/2013,V3.10a,V25.11,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,3,1,30,Physical
+Lulu,117,Lulu,the Fae Sorceress,2,Support,Mage,Mana,Ranged,3/20/2012,V1.0.0.136,V25.10,{'Enchanter'},{'Support'},{'Support'},2,1,2,1,3,80,Magic
+Lux,99,Lux,the Lady of Luminosity,1,Mage,Support,Mana,Ranged,10/19/2010,V1.0.0.103,V14.10,"{'Artillery', 'Burst'}","{'Support', 'Middle'}","{'Support', 'Middle'}",3,1,2,1,2,90,Magic
+Malphite,54,Malphite,Shard of the Monolith,1,Tank,Mage,Mana,Melee,9/2/2009,V0.9.22.16,V14.21,{'Vanguard'},{'Top'},"{'Support', 'Middle', 'Top'}",1,3,3,1,1,75,Magic
+Malzahar,90,Malzahar,the Prophet of the Void,1,Mage,Assassin,Mana,Ranged,6/1/2010,V1.0.0.86,V25.04,{'Battlemage'},{'Middle'},{'Middle'},3,1,3,1,2,100,Magic
+Maokai,57,Maokai,the Twisted Treant,1,Tank,Support,Mana,Melee,2/16/2011,V1.0.0.111,V14.22,{'Vanguard'},{'Support'},"{'Jungle', 'Support'}",1,3,3,1,2,75,Magic
+Master Yi,11,MasterYi,the Wuju Bladesman,1,Assassin,Fighter,Mana,Melee,2/21/2009,Alpha Week 2,V25.06,{'Skirmisher'},{'Jungle'},{'Jungle'},3,1,1,2,1,10,Physical
+Mel,800,Mel,the Soul's Reflection,2,Mage,Support,Mana,Ranged,1/23/2025,V25.02,V25.13,{'Artillery'},"{'Support', 'Middle'}","{'Support', 'Middle'}",3,1,2,1,1,100,Magic
+Milio,902,Milio,The Gentle Flame,1,Support,Mage,Mana,Ranged,3/23/2023,V13.6,V25.13,{'Enchanter'},{'Support'},{'Support'},1,1,2,3,3,80,Magic
+Miss Fortune,21,MissFortune,the Bounty Hunter,1,Marksman,Mage,Mana,Ranged,9/8/2010,V1.0.0.100,V25.03,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,1,1,30,Physical
+Mordekaiser,82,Mordekaiser,the Iron Revenant,2,Fighter,Mage,Shield,Melee,2/24/2010,V1.0.0.75,V25.12,{'Juggernaut'},{'Top'},{'Top'},3,2,1,1,2,80,Magic
+Morgana,25,Morgana,the Fallen,1,Mage,Support,Mana,Ranged,2/21/2009,Alpha Week 2,V25.09,{'Catcher'},{'Support'},{'Support'},2,1,3,1,2,100,Magic
+Naafiri,950,Naafiri,the Hound of a Hundred Bites,1,Assassin,Fighter,Mana,Melee,7/19/2023,V13.14,V25.11,{'Assassin'},{'Middle'},{'Middle'},3,1,1,3,1,70,Physical
+Nami,267,Nami,the Tidecaller,2,Support,Mage,Mana,Ranged,12/7/2012,V1.0.0.152,V14.24,{'Enchanter'},{'Support'},{'Support'},1,1,3,1,2,90,Magic
+Nasus,75,Nasus,the Curator of the Sands,1,Fighter,Tank,Mana,Melee,10/1/2009,V0.9.25.24,V25.03,{'Juggernaut'},{'Top'},{'Top'},2,3,2,1,1,20,Physical
+Nautilus,111,Nautilus,the Titan of the Depths,2,Tank,Support,Mana,Melee,2/14/2012,V1.0.0.134,V25.04,{'Vanguard'},{'Support'},{'Support'},1,3,3,1,1,80,Magic
+Neeko,518,Neeko,the Curious Chameleon,1,Mage,Support,Mana,Ranged,12/5/2018,V8.24,V25.13,"{'Catcher', 'Burst'}","{'Support', 'Middle'}","{'Support', 'Middle'}",3,1,3,1,1,80,Magic
+Nidalee,76,Nidalee,the Bestial Huntress,2,Assassin,Mage,Mana,Ranged,12/17/2009,V1.0.0.63,V25.13,{'Specialist'},{'Jungle'},{'Jungle'},3,1,1,3,2,75,Magic
+Nilah,895,Nilah,the Joy Unbound,3,Fighter,Assassin,Mana,Melee,7/13/2022,V12.13,V14.21,{'Skirmisher'},{'Bottom'},{'Bottom'},3,1,1,3,2,25,Physical
+Nocturne,56,Nocturne,the Eternal Nightmare,1,Fighter,Assassin,Mana,Melee,3/15/2011,V1.0.0.113,V25.10,{'Assassin'},{'Jungle'},{'Jungle'},3,1,2,2,2,30,Physical
+Nunu & Willump,20,Nunu,the Boy and His Yeti,1,Tank,Mage,Mana,Melee,2/21/2009,Alpha Week 2,V25.09,{'Vanguard'},{'Jungle'},{'Jungle'},1,3,2,1,2,80,Magic
+Olaf,2,Olaf,the Berserker,1,Fighter,Tank,Mana,Melee,6/9/2010,V1.0.0.87,V25.07,{'Diver'},{'Top'},{'Top'},2,2,2,1,1,30,Physical
+Orianna,61,Orianna,the Lady of Clockwork,3,Mage,Support,Mana,Ranged,6/1/2011,V1.0.0.119,V25.09,{'Burst'},{'Middle'},{'Middle'},2,1,2,1,2,90,Magic
+Ornn,516,Ornn,The Fire below the Mountain,2,Tank,Fighter,Mana,Melee,8/23/2017,V7.17,V25.02,{'Vanguard'},{'Top'},{'Top'},1,3,3,1,2,60,Physical
+Pantheon,80,Pantheon,the Unbreakable Spear,1,Fighter,Assassin,Mana,Melee,2/2/2010,V1.0.0.72,V14.20,{'Diver'},"{'Support', 'Top'}","{'Jungle', 'Support', 'Middle', 'Top'}",3,2,2,2,1,75,Physical
+Poppy,78,Poppy,Keeper of the Hammer,2,Tank,Fighter,Mana,Melee,1/13/2010,V1.0.0.70,V25.09,{'Warden'},"{'Jungle', 'Top'}","{'Jungle', 'Top'}",2,3,3,2,1,75,Physical
+Pyke,555,Pyke,the Bloodharbor Ripper,2,Support,Assassin,Mana,Melee,5/31/2018,V8.11,V25.11,"{'Catcher', 'Assassin'}",{'Support'},{'Support'},2,1,3,3,1,50,Physical
+Qiyana,246,Qiyana,Empress of the Elements,3,Assassin,Fighter,Mana,Melee,6/28/2019,V9.13,V14.21,{'Assassin'},{'Middle'},{'Middle'},3,1,2,2,1,70,Physical
+Quinn,133,Quinn,Demacia's Wings,2,Marksman,Assassin,Mana,Ranged,3/1/2013,V3.03,V25.03,{'Specialist'},{'Top'},{'Top'},3,1,2,3,1,20,Physical
+Rakan,497,Rakan,The Charmer,2,Support,,Mana,Melee,4/19/2017,V7.8,V25.03,{'Catcher'},{'Support'},{'Support'},1,2,3,3,3,90,Magic
+Rammus,33,Rammus,the Armordillo,1,Tank,Fighter,Mana,Melee,7/10/2009,"July 10, 2009 Patch",V25.13,{'Vanguard'},{'Jungle'},{'Jungle'},2,3,3,2,1,65,Physical
+Rek'Sai,421,RekSai,the Void Burrower,2,Fighter,Tank,Rage,Melee,12/11/2014,V4.21,V14.12,{'Diver'},{'Jungle'},{'Jungle'},2,2,2,2,2,30,Physical
+Rell,526,Rell,the Iron Maiden,2,Tank,Support,Mana,Melee,12/10/2020,V10.25,V25.03,{'Vanguard'},{'Support'},{'Support'},1,3,3,2,2,85,Magic
+Renata Glasc,888,Renata,the Chem-Baroness,2,Support,Mage,Mana,Ranged,2/17/2022,V12.4,V25.13,{'Enchanter'},{'Support'},{'Support'},2,1,3,1,2,80,Magic
+Renekton,58,Renekton,the Butcher of the Sands,1,Fighter,Tank,Fury,Melee,1/18/2011,V1.0.0.109,V25.08,{'Diver'},{'Top'},{'Top'},2,2,2,2,1,45,Physical
+Rengar,107,Rengar,the Pridestalker,2,Assassin,Fighter,Ferocity,Melee,8/21/2012,V1.0.0.145,V25.12,"{'Diver', 'Assassin'}",{'Jungle'},"{'Jungle', 'Top'}",3,1,2,2,1,30,Physical
+Riven,92,Riven,the Exile,3,Fighter,Assassin,None,Melee,9/14/2011,V1.0.0.125,V14.24,{'Skirmisher'},{'Top'},{'Top'},3,2,2,3,1,75,Physical
+Rumble,68,Rumble,the Mechanized Menace,2,Fighter,Mage,Heat,Melee,4/26/2011,V1.0.0.116,V25.12,{'Battlemage'},{'Top'},"{'Middle', 'Top'}",3,2,2,1,1,90,Magic
+Ryze,13,Ryze,the Rune Mage,3,Mage,Fighter,Mana,Ranged,2/21/2009,Alpha Week 2,V25.13,{'Battlemage'},{'Middle'},{'Middle'},3,1,2,2,2,100,Magic
+Samira,360,Samira,the Desert Rose,3,Marksman,Assassin,Mana,Ranged,9/21/2020,V10.19,V25.12,{'Marksman'},{'Bottom'},{'Bottom'},3,2,1,3,1,0,Physical
+Sejuani,113,Sejuani,Fury of the North,2,Tank,Fighter,Mana,Melee,1/17/2012,V1.0.0.132,V14.15,{'Vanguard'},{'Jungle'},{'Jungle'},2,2,3,2,1,75,Magic
+Senna,235,Senna,the Redeemer,2,Support,Marksman,Mana,Ranged,11/10/2019,V9.22,V25.12,"{'Enchanter', 'Marksman'}","{'Support', 'Bottom'}","{'Support', 'Bottom'}",2,1,2,1,3,30,Physical
+Seraphine,147,Seraphine,the Starry-Eyed Songstress,1,Support,Mage,Mana,Ranged,10/29/2020,V10.22,V25.05,"{'Burst', 'Enchanter'}","{'Support', 'Bottom'}","{'Support', 'Bottom'}",3,1,3,1,2,100,Magic
+Sett,875,Sett,the Boss,2,Fighter,Tank,Grit,Melee,1/14/2020,V10.1,V14.10,{'Juggernaut'},{'Top'},{'Top'},2,2,2,2,1,40,Physical
+Shaco,35,Shaco,the Demon Jester,3,Assassin,,Mana,Melee,10/10/2009,V0.9.25.34,V25.07,{'Assassin'},{'Jungle'},"{'Jungle', 'Support'}",3,1,2,2,2,45,Physical
+Shen,98,Shen,the Eye of Twilight,1,Tank,,Energy,Melee,3/24/2010,V1.0.0.81,V25.12,{'Warden'},{'Top'},"{'Support', 'Top'}",2,3,2,2,3,45,Physical
+Shyvana,102,Shyvana,the Half-Dragon,1,Fighter,Mage,Fury,Melee,11/1/2011,V1.0.0.128,V14.23,{'Juggernaut'},{'Jungle'},{'Jungle'},2,2,1,2,1,55,Physical
+Singed,27,Singed,the Mad Chemist,2,Tank,Mage,Mana,Melee,4/18/2009,"April 18, 2009 Patch",V25.08,{'Specialist'},{'Top'},{'Top'},2,3,2,2,1,100,Magic
+Sion,14,Sion,The Undead Juggernaut,1,Tank,Fighter,Mana,Melee,2/21/2009,Alpha Week 2,V25.11,{'Vanguard'},{'Top'},{'Top'},2,3,3,1,1,65,Physical
+Sivir,15,Sivir,the Battle Mistress,2,Marksman,,Mana,Ranged,2/21/2009,Alpha Week 2,V25.11,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,1,2,10,Physical
+Skarner,72,Skarner,the Primordial Sovereign,2,Tank,Fighter,Mana,Melee,8/9/2011,V1.0.0.123,V25.09,"{'Juggernaut', 'Vanguard'}","{'Jungle', 'Top'}","{'Jungle', 'Top'}",2,3,3,2,1,45,Physical
+Smolder,901,Smolder,the Fiery Fledgling,2,Marksman,Mage,Mana,Ranged,1/31/2024,V14.2,V25.11,{'Marksman'},{'Bottom'},"{'Bottom', 'Middle', 'Top'}",3,1,1,1,1,10,Physical
+Sona,37,Sona,Maven of the Strings,1,Support,Mage,Mana,Ranged,9/21/2010,V1.0.0.101,V25.08,{'Enchanter'},{'Support'},{'Support'},2,1,2,1,2,90,Magic
+Soraka,16,Soraka,the Starchild,1,Support,Mage,Mana,Ranged,2/21/2009,Alpha Week 2,V14.24,{'Enchanter'},{'Support'},{'Support'},1,1,2,1,3,100,Magic
+Swain,50,Swain,the Noxian Grand General,2,Mage,Support,Mana,Ranged,10/5/2010,V1.0.0.102,V25.12,{'Battlemage'},"{'Support', 'Middle'}","{'Support', 'Bottom', 'Middle'}",2,2,2,1,1,100,Magic
+Sylas,517,Sylas,the Unshackled,3,Mage,Assassin,Mana,Melee,1/25/2019,V9.2,V25.13,"{'Burst', 'Skirmisher'}",{'Middle'},"{'Middle', 'Top'}",2,2,1,3,1,70,Magic
+Syndra,134,Syndra,the Dark Sovereign,3,Mage,,Mana,Ranged,9/13/2012,V1.0.0.147,V25.08,{'Burst'},{'Middle'},{'Middle'},3,1,2,1,1,100,Magic
+Tahm Kench,223,TahmKench,The River King,1,Tank,Support,Mana,Melee,7/9/2015,V5.13,V25.02,{'Warden'},{'Top'},"{'Support', 'Top'}",2,3,2,1,3,65,Magic
+Taliyah,163,Taliyah,the Stoneweaver,2,Mage,Support,Mana,Ranged,5/18/2016,V6.10,V25.12,{'Battlemage'},{'Jungle'},"{'Jungle', 'Middle'}",3,1,2,1,3,100,Magic
+Talon,91,Talon,the Blade's Shadow,2,Assassin,,Mana,Melee,8/24/2011,V1.0.0.124,V25.11,{'Assassin'},{'Middle'},{'Jungle'},3,1,1,2,1,65,Physical
+Taric,44,Taric,the Shield of Valoran,2,Support,Tank,Mana,Melee,8/19/2009,V0.9.22.15,V14.21,"{'Warden', 'Enchanter'}",{'Support'},"{'Support', 'Middle'}",1,2,2,1,3,75,Physical
+Teemo,17,Teemo,the Swift Scout,1,Marksman,Mage,Mana,Ranged,2/21/2009,Alpha Week 2,V25.04,{'Specialist'},{'Top'},"{'Jungle', 'Support', 'Top'}",3,1,2,1,2,30,Magic
+Thresh,412,Thresh,the Chain Warden,3,Support,Tank,Mana,Ranged,1/23/2013,V1.0.0.154,V25.03,{'Catcher'},{'Support'},{'Support'},1,2,3,1,3,75,Physical
+Tristana,18,Tristana,the Yordle Gunner,1,Marksman,Assassin,Mana,Ranged,2/21/2009,Alpha Week 2,V25.08,{'Marksman'},{'Bottom'},"{'Bottom', 'Middle'}",3,1,2,2,1,20,Physical
+Trundle,48,Trundle,the Troll King,1,Fighter,Tank,Mana,Melee,12/1/2010,V1.0.0.106,V25.07,{'Juggernaut'},{'Top'},"{'Jungle', 'Top'}",2,3,1,1,2,20,Physical
+Tryndamere,23,Tryndamere,the Barbarian King,1,Fighter,Assassin,Fury,Melee,5/1/2009,"May 1, 2009 Patch",V14.20,{'Skirmisher'},{'Top'},{'Top'},3,2,1,2,1,10,Physical
+Twisted Fate,4,TwistedFate,the Card Master,2,Mage,Marksman,Mana,Ranged,2/21/2009,Alpha Week 2,V25.13,{'Burst'},"{'Bottom', 'Middle'}","{'Bottom', 'Middle', 'Top'}",3,1,2,2,2,65,Magic
+Twitch,29,Twitch,the Plague Rat,2,Marksman,Assassin,Mana,Ranged,5/1/2009,"May 1, 2009 Patch",V25.13,{'Marksman'},{'Bottom'},"{'Support', 'Bottom'}",3,1,1,2,1,0,Physical
+Udyr,77,Udyr,the Spirit Walker,1,Fighter,Tank,Mana,Melee,12/2/2009,V1.0.0.61,V25.11,{'Juggernaut'},"{'Jungle', 'Top'}","{'Jungle', 'Top'}",2,3,2,2,1,35,Physical
+Urgot,6,Urgot,the Dreadnought,2,Fighter,Tank,Mana,Ranged,8/24/2010,V1.0.0.99,V25.06,{'Juggernaut'},{'Top'},{'Top'},2,2,2,1,1,55,Physical
+Varus,110,Varus,the Arrow of Retribution,2,Marksman,Mage,Mana,Ranged,5/8/2012,V1.0.0.139,V25.12,"{'Artillery', 'Marksman'}",{'Bottom'},{'Bottom'},3,1,2,1,1,20,Physical
+Vayne,67,Vayne,the Night Hunter,2,Marksman,Assassin,Mana,Ranged,5/10/2011,V1.0.0.118,V14.22,{'Marksman'},{'Bottom'},"{'Bottom', 'Top'}",3,1,2,2,1,0,Physical
+Veigar,45,Veigar,the Tiny Master of Evil,2,Mage,,Mana,Ranged,7/24/2009,V0.8.22.115,V25.09,{'Burst'},{'Middle'},"{'Support', 'Middle'}",3,1,3,1,1,100,Magic
+Vel'Koz,161,Velkoz,the Eye of the Void,2,Mage,Support,Mana,Ranged,2/27/2014,V4.3,V14.24,{'Artillery'},{'Support'},"{'Support', 'Middle'}",3,1,2,1,1,100,Magic
+Vex,711,Vex,the Gloomist,2,Mage,,Mana,Ranged,9/23/2021,V11.19,V25.09,{'Burst'},{'Middle'},{'Middle'},3,2,2,2,1,90,Magic
+Vi,254,Vi,the Piltover Enforcer,1,Fighter,Assassin,Mana,Melee,12/19/2012,V1.0.0.153,V25.13,{'Diver'},{'Jungle'},{'Jungle'},2,2,3,2,1,55,Physical
+Viego,234,Viego,The Ruined King,3,Fighter,Assassin,None,Melee,1/21/2021,V11.2,V25.13,{'Skirmisher'},{'Jungle'},{'Jungle'},3,1,2,2,1,20,Physical
+Viktor,112,Viktor,the Herald of the Arcane,3,Mage,,Mana,Ranged,12/29/2011,V1.0.0.131,V25.06,{'Battlemage'},{'Middle'},{'Middle'},3,1,2,1,1,90,Magic
+Vladimir,8,Vladimir,the Crimson Reaper,3,Mage,Fighter,Crimson Rush,Ranged,7/27/2010,V1.0.0.97,V25.11,{'Battlemage'},{'Middle'},"{'Middle', 'Top'}",3,2,1,1,1,100,Magic
+Volibear,106,Volibear,the Relentless Storm,1,Fighter,Tank,Mana,Melee,11/29/2011,V1.0.0.130,V25.07,{'Juggernaut'},{'Top'},"{'Jungle', 'Top'}",2,3,2,2,1,30,Physical
+Warwick,19,Warwick,the Uncaged Wrath of Zaun,1,Fighter,Tank,Mana,Melee,2/21/2009,Alpha Week 2,V25.08,{'Diver'},{'Jungle'},"{'Jungle', 'Top'}",2,2,2,1,1,30,Physical
+Wukong,62,MonkeyKing,the Monkey King,1,Fighter,Tank,Mana,Melee,7/26/2011,V1.0.0.122,V25.03,{'Diver'},{'Jungle'},"{'Jungle', 'Top'}",2,2,2,2,1,55,Physical
+Xayah,498,Xayah,the Rebel,2,Marksman,,Mana,Ranged,4/19/2017,V7.8,V14.21,{'Marksman'},{'Bottom'},{'Bottom'},3,2,3,1,1,30,Physical
+Xerath,101,Xerath,the Magus Ascendant,1,Mage,Support,Mana,Ranged,10/5/2011,V1.0.0.126,V25.08,{'Artillery'},"{'Support', 'Middle'}","{'Support', 'Middle'}",3,1,2,1,1,90,Magic
+Xin Zhao,5,XinZhao,the Seneschal of Demacia,1,Fighter,Tank,Mana,Melee,7/13/2010,V1.0.0.96,V25.10,{'Diver'},{'Jungle'},{'Jungle'},2,2,2,2,1,35,Physical
+Yasuo,157,Yasuo,the Unforgiven,3,Fighter,Assassin,Flow,Melee,12/13/2013,V3.15,V25.11,{'Skirmisher'},"{'Bottom', 'Middle', 'Top'}","{'Bottom', 'Middle', 'Top'}",3,1,2,3,2,20,Physical
+Yone,777,Yone,the Unforgotten,3,Fighter,Assassin,Flow,Melee,8/6/2020,V10.16,V25.09,"{'Assassin', 'Skirmisher'}","{'Middle', 'Top'}","{'Middle', 'Top'}",3,1,2,3,1,45,Physical
+Yorick,83,Yorick,Shepherd of Souls,2,Fighter,Tank,Mana,Melee,6/22/2011,V1.0.0.120,V25.13,{'Juggernaut'},{'Top'},{'Top'},2,2,2,1,2,55,Physical
+Yunara,804,Yunara,the Unbroken Faith,2,Marksman,,Mana,Ranged,7/16/2025,V25.14,V25.14,{'Marksman'},{'Bottom'},{'Bottom'},3,1,1,2,0,35,Physical
+Yuumi,350,Yuumi,the Magical Cat,1,Support,Mage,Mana,Ranged,5/14/2019,V9.10,V25.10,{'Enchanter'},{'Support'},{'Support'},1,1,1,3,3,100,Magic
+Zac,154,Zac,the Secret Weapon,1,Tank,Fighter,Health,Melee,3/29/2013,V3.5,V25.13,{'Vanguard'},{'Jungle'},"{'Jungle', 'Support', 'Top'}",2,3,3,2,1,100,Magic
+Zed,238,Zed,the Master of Shadows,3,Assassin,,Energy,Melee,11/13/2012,V1.0.0.151,V25.08,{'Assassin'},{'Middle'},"{'Jungle', 'Middle'}",3,1,1,3,1,55,Physical
+Zeri,221,Zeri,The Spark of Zaun,3,Marksman,,Mana,Ranged,1/20/2022,V12.2,V25.12,{'Marksman'},{'Bottom'},{'Bottom'},2,1,2,3,0,35,Physical
+Ziggs,115,Ziggs,the Hexplosives Expert,1,Mage,,Mana,Ranged,2/1/2012,V1.0.0.133,V25.04,{'Artillery'},{'Bottom'},"{'Bottom', 'Middle'}",3,1,2,2,1,90,Magic
+Zilean,26,Zilean,the Chronokeeper,2,Support,Mage,Mana,Ranged,4/18/2009,"April 18, 2009 Patch",V25.13,{'Specialist'},{'Support'},{'Support'},2,1,2,2,3,100,Magic
+Zoe,142,Zoe,the Aspect of Twilight,3,Mage,Support,Mana,Ranged,11/21/2017,V7.23,V25.08,{'Burst'},{'Middle'},{'Middle'},3,1,2,2,1,100,Magic
+Zyra,143,Zyra,Rise of the Thorns,1,Mage,Support,Mana,Ranged,7/24/2012,V1.0.0.143,V14.24,{'Catcher'},{'Support'},{'Support'},3,1,3,1,1,100,Magic

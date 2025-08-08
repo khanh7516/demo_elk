@@ -1,0 +1,63 @@
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Post {
+  id             Int      @id @default(autoincrement())
+  title          String
+  description    String
+  content        String    
+  category       String
+  tags           String[]   
+  status         String
+  authorName     String
+  authorEmail    String
+  viewCount      Int
+  likeCount      Int
+  source         String
+  language       Language
+  publishedAt    DateTime?
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+}
+
+enum Language {
+  EN
+  VI
+  JP
+  FR
+  DE
+  ZH
+}
+
+model Champion {
+  id                 Int      @id @default(autoincrement())
+  id_champion        Int    
+  name               String
+  apiname            String
+  nickname           String
+  difficulty         Int
+  herotype           String
+  alttype            String
+  resource           String
+  rangetype          String
+  date               DateTime
+  patch              String
+  changes            String
+  role               String[]
+  client_positions   String[]
+  external_positions String[]
+  damage             Int
+  toughness          Int
+  control            Int
+  mobility           Int
+  utility            Int
+  style              Int
+  adaptivetype       String
+}
